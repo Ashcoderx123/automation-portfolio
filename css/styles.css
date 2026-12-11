@@ -246,3 +246,9 @@ h1 .grad{display:block;background:linear-gradient(180deg,#FFFFFF 0%,#A1A1AA 100%
 .git-photo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26%;background:linear-gradient(to top,#0A0A0C 0%,rgba(10,10,12,.45) 35%,transparent 100%);height:26%;pointer-events:none}
 @media(max-width:1000px){.who{grid-template-columns:1fr;gap:32px}.foot-card.git{grid-template-columns:minmax(0,1fr) 320px}.git-photo img{width:300px;height:300px}}
 @media(max-width:760px){.who{padding:28px}.who-main h2{font-size:32px}.who-meta{grid-template-columns:1fr}.foot-card.git{grid-template-columns:1fr}.git-copy{padding:36px 24px 8px}.git-photo{height:280px}.git-photo img{width:270px;height:270px}}
+
+/* Justified bio paragraphs in Who am I */
+#who-am-i p {
+  text-align: justify;
+  text-justify: inter-word;
+}
